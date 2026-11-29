@@ -938,7 +938,7 @@
                 "open_issues": 0,
                 "owner": "ducha-aiki",
                 "repo": "pyransac",
-                "stars": 90,
+                "stars": 91,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:47:05.447Z"
@@ -980,7 +980,7 @@
                 "open_issues": 60,
                 "owner": "magicleap",
                 "repo": "SuperGluePretrainedNetwork",
-                "stars": 4112,
+                "stars": 4113,
                 "topics": [
                   "deep-learning",
                   "feature-matching",
@@ -1209,7 +1209,7 @@
                 "open_issues": 3,
                 "owner": "gtolias",
                 "repo": "how",
-                "stars": 95,
+                "stars": 96,
                 "topics": [
                   "deep-descriptors",
                   "image-retrieval",
@@ -1291,7 +1291,7 @@
                 "open_issues": 15,
                 "owner": "naver",
                 "repo": "deep-image-retrieval",
-                "stars": 683,
+                "stars": 684,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:47:05.447Z"
@@ -1312,7 +1312,7 @@
                 "open_issues": 1271,
                 "owner": "tensorflow",
                 "repo": "models",
-                "stars": 77634,
+                "stars": 77632,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:47:05.447Z"
@@ -1333,7 +1333,7 @@
                 "open_issues": 34,
                 "owner": "filipradenovic",
                 "repo": "cnnimageretrieval-pytorch",
-                "stars": 1500,
+                "stars": 1501,
                 "topics": [
                   "cnn",
                   "convolutional-neural-networks",
@@ -1360,7 +1360,7 @@
                 "open_issues": 15,
                 "owner": "naver",
                 "repo": "deep-image-retrieval",
-                "stars": 683,
+                "stars": 684,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:47:05.447Z"
@@ -1381,7 +1381,7 @@
                 "open_issues": 1271,
                 "owner": "tensorflow",
                 "repo": "models",
-                "stars": 77634,
+                "stars": 77632,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:47:05.447Z"
@@ -1402,7 +1402,7 @@
                 "open_issues": 34,
                 "owner": "filipradenovic",
                 "repo": "cnnimageretrieval-pytorch",
-                "stars": 1500,
+                "stars": 1501,
                 "topics": [
                   "cnn",
                   "convolutional-neural-networks",
@@ -1637,7 +1637,7 @@
             "open_issues": 1271,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77634,
+            "stars": 77632,
             "topics": []
           },
           "first_seen": "2026-08-28T18:47:05.447Z"
@@ -1664,7 +1664,7 @@
             "open_issues": 15,
             "owner": "svip-lab",
             "repo": "FastMVSNet",
-            "stars": 259,
+            "stars": 258,
             "topics": [
               "cvpr2020",
               "multi-view-stereo",
@@ -1853,7 +1853,7 @@
                 "open_issues": 6,
                 "owner": "tsattler",
                 "repo": "visuallocalizationbenchmark",
-                "stars": 359,
+                "stars": 360,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:47:05.447Z"
@@ -1911,7 +1911,7 @@
                 "open_issues": 175,
                 "owner": "cvg",
                 "repo": "Hierarchical-Localization",
-                "stars": 4273,
+                "stars": 4272,
                 "topics": [
                   "deep-learning",
                   "feature-matching",
@@ -1936,7 +1936,7 @@
                 "id": 179858671,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T14:51:28Z",
+                "last_commit": "2026-11-29T15:13:44Z",
                 "open_issues": 1,
                 "owner": "luigifreda",
                 "repo": "pyslam",
@@ -1976,7 +1976,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:38:09.613Z",
+    "last_updated": "2026-11-29T15:39:20.008Z",
     "original_repository_info": {
       "archived": false,
       "description": "My personal note about local and global descriptor",
