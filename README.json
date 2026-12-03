@@ -775,7 +775,7 @@
                 "open_issues": 48,
                 "owner": "rpautrat",
                 "repo": "SuperPoint",
-                "stars": 2552,
+                "stars": 2553,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:47:05.447Z"
@@ -1123,7 +1123,7 @@
                 "open_issues": 25,
                 "owner": "inrainbws",
                 "repo": "cnn-registration",
-                "stars": 460,
+                "stars": 459,
                 "topics": [
                   "convolutional-neural-networks",
                   "image-registration"
@@ -1308,11 +1308,11 @@
                 "id": 51117837,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T17:50:15Z",
-                "open_issues": 1271,
+                "last_commit": "2026-12-03T07:29:49Z",
+                "open_issues": 1272,
                 "owner": "tensorflow",
                 "repo": "models",
-                "stars": 77632,
+                "stars": 77630,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:47:05.447Z"
@@ -1377,11 +1377,11 @@
                 "id": 51117837,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T17:50:15Z",
-                "open_issues": 1271,
+                "last_commit": "2026-12-03T07:29:49Z",
+                "open_issues": 1272,
                 "owner": "tensorflow",
                 "repo": "models",
-                "stars": 77632,
+                "stars": 77630,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:47:05.447Z"
@@ -1633,11 +1633,11 @@
             "id": 51117837,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T17:50:15Z",
-            "open_issues": 1271,
+            "last_commit": "2026-12-03T07:29:49Z",
+            "open_issues": 1272,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77632,
+            "stars": 77630,
             "topics": []
           },
           "first_seen": "2026-08-28T18:47:05.447Z"
@@ -1908,10 +1908,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-22T14:27:26Z",
-                "open_issues": 175,
+                "open_issues": 176,
                 "owner": "cvg",
                 "repo": "Hierarchical-Localization",
-                "stars": 4277,
+                "stars": 4280,
                 "topics": [
                   "deep-learning",
                   "feature-matching",
@@ -1940,7 +1940,7 @@
                 "open_issues": 1,
                 "owner": "luigifreda",
                 "repo": "pyslam",
-                "stars": 3443,
+                "stars": 3444,
                 "topics": [
                   "3d-reconstruction",
                   "depth-estimation",
@@ -1976,7 +1976,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T02:50:16.610Z",
+    "last_updated": "2026-12-03T07:38:52.584Z",
     "original_repository_info": {
       "archived": false,
       "description": "My personal note about local and global descriptor",
